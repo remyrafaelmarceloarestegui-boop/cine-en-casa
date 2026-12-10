@@ -1,0 +1,76 @@
+{
+  "destacados": [
+    {
+      "id": "peli-1",
+      "titulo": "Tears of Steel",
+      "anio": 2024,
+      "tipo": "pelicula",
+      "coleccion": "Ciencia Ficción y Acción",
+      "idioma": "Español Latino",
+      "sinopsis": "Un grupo de guerreros y científicos intenta rescatar el mundo de robots destructivos en una ciudad futurista.",
+      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tears_of_Steel_poster.jpg/800px-Tears_of_Steel_poster.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg",
+      "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+    },
+    {
+      "id": "peli-2",
+      "titulo": "Sintel: La Búsqueda",
+      "anio": 2023,
+      "tipo": "pelicula",
+      "coleccion": "Supervivencia y Aventura",
+      "idioma": "Español Latino",
+      "sinopsis": "Una joven emprende un peligroso viaje por tierras heladas para rescatar a un pequeño dragón.",
+      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/800px-Sintel_poster.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/440px-Sintel_poster.jpg",
+      "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
+    }
+  ],
+  "catalogo": [
+    {
+      "id": "peli-1",
+      "titulo": "Tears of Steel",
+      "anio": 2024,
+      "tipo": "pelicula",
+      "coleccion": "Ciencia Ficción y Acción",
+      "idioma": "Español Latino",
+      "sinopsis": "Un grupo de guerreros y científicos intenta rescatar el mundo de robots destructivos en una ciudad futurista.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg",
+      "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+    },
+    {
+      "id": "peli-2",
+      "titulo": "Sintel: La Búsqueda",
+      "anio": 2023,
+      "tipo": "pelicula",
+      "coleccion": "Supervivencia y Aventura",
+      "idioma": "Español Latino",
+      "sinopsis": "Una joven emprende un peligroso viaje por tierras heladas para rescatar a un pequeño dragón.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/440px-Sintel_poster.jpg",
+      "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
+    },
+    {
+      "id": "serie-1",
+      "titulo": "Crónicas del Futuro",
+      "anio": 2025,
+      "tipo": "serie",
+      "coleccion": "Series en Español Latino",
+      "idioma": "Español Latino",
+      "sinopsis": "Serie de prueba con selector de episodios y guardado automático del minuto donde te quedaste.",
+      "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=440&q=80",
+      "episodios": [
+        {
+          "temporada": 1,
+          "numero": 1,
+          "titulo": "El Comienzo",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "temporada": 1,
+          "numero": 2,
+          "titulo": "La Señal",
+          "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        }
+      ]
+    }
+  ]
+}

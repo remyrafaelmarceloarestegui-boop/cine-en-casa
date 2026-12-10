@@ -8,8 +8,8 @@
       "coleccion": "Ciencia Ficción y Acción",
       "idioma": "Español Latino",
       "sinopsis": "Un grupo de guerreros y científicos intenta rescatar el mundo de robots destructivos en una ciudad futurista.",
-      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tears_of_Steel_poster.jpg/800px-Tears_of_Steel_poster.jpg",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg",
+      "banner": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80",
+      "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=440&q=80",
       "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
     },
     {
@@ -20,8 +20,8 @@
       "coleccion": "Supervivencia y Aventura",
       "idioma": "Español Latino",
       "sinopsis": "Una joven emprende un peligroso viaje por tierras heladas para rescatar a un pequeño dragón.",
-      "banner": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/800px-Sintel_poster.jpg",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/440px-Sintel_poster.jpg",
+      "banner": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
+      "poster": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=440&q=80",
       "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
     }
   ],
@@ -34,7 +34,7 @@
       "coleccion": "Ciencia Ficción y Acción",
       "idioma": "Español Latino",
       "sinopsis": "Un grupo de guerreros y científicos intenta rescatar el mundo de robots destructivos en una ciudad futurista.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tears_of_Steel_poster.jpg/440px-Tears_of_Steel_poster.jpg",
+      "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=440&q=80",
       "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
     },
     {
@@ -45,7 +45,7 @@
       "coleccion": "Supervivencia y Aventura",
       "idioma": "Español Latino",
       "sinopsis": "Una joven emprende un peligroso viaje por tierras heladas para rescatar a un pequeño dragón.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/440px-Sintel_poster.jpg",
+      "poster": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=440&q=80",
       "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
     },
     {
